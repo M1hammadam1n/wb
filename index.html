@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WB-Clone - Маркетплейс</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">WB-Clone</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Искать товары, бренды, продавцов">
+                <button>🔎</button>
+            </div>
+            <nav class="user-nav">
+                <a href="#">🏠 Главная</a>
+                <a href="#">❤️ Избранное</a>
+                <a href="#" id="cart-icon">🛒 Корзина (<span id="cart-count">0</span>)</a>
+                <a href="#">👤 Профиль</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <aside class="sidebar">
+            <h3>Категории</h3>
+            <ul>
+                <li><a href="#">Одежда</a></li>
+                <li><a href="#">Обувь</a></li>
+                <li><a href="#">Электроника</a></li>
+                <li><a href="#">Детские товары</a></li>
+            </ul>
+        </aside>
+
+        <section class="product-list" id="product-list">
+            <h2>🔥 Хиты продаж</h2>
+            </section>
+
+        <div id="cart-sidebar" class="cart-sidebar">
+          <button id="close-cart" , class="close-btn">×</button>
+            <h3>🛒 Ваша корзина</h3>
+            <ul id="cart-items">
+                </ul>
+            <p>Итого: <span id="cart-total">0</span> ₽</p>
+            <button class="checkout-btn">Оформить заказ</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
